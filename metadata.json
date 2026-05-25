@@ -1,0 +1,6 @@
+{
+  "name": "CampusNexus",
+  "description": "Smart Campus Companion mobile application for university students and staff with timetable, maps, staff directory, announcements, and Firebase integration.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
